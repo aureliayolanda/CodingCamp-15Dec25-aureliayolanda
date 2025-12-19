@@ -1,13 +1,35 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Data Barang</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>hello world</h1>
-    <p>this is sample html document.</p>
-</body>
 
+<div class="container">
+    <h2>Data Barang</h2>
+
+    <input type="hidden" id="indexEdit">
+
+    <input type="text" id="nama" placeholder="Nama Barang">
+    <input type="number" id="harga" placeholder="Harga">
+
+    <button onclick="simpanData()">Simpan</button>
+
+    <table>
+        <thead>
+            <tr>
+                <th>No</th>
+                <th>Nama</th>
+                <th>Harga</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+        <tbody id="dataList"></tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+</body>
 </html>
